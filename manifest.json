@@ -1,0 +1,21 @@
+{
+  "name": "Lerni — Executive Function Companion",
+  "short_name": "Lerni",
+  "description": "A gentle Material Expressive productivity companion designed for neurodivergent brains.",
+  "start_url": "./",
+  "id": "/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8FAF5",
+  "theme_color": "#80D141",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
